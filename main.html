@@ -1,23 +1,68 @@
+/*  your css code here. If applicable */
 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Grid Layout</title>
+<style>
+  body {
+    margin: 0;
+    background: #2f6b1f;
+  }
 
-<html>
-  <head>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
+  .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    grid-template-rows: 
+      120px
+      120px
+      120px
+      120px
+      120px;
+    gap: 10px;
+    padding: 10px;
+    height: 100vh;
+  }
 
-  <body>
-    <body id="grid">
-      <div>1</div>
-      <div>2</div>
-      <div>3</div>
-      <div>4</div>
-      <div>5</div>
-      <div>6</div>
-      <div>7</div>
-      <div>8</div>
-      <div>9</div>
-      <div>10</div>
-    </body>
-    <script type="text/javascript" src="./script.js"></script>
-  </body>
+  .item {
+    background: #3b7d23;
+    color: white;
+    font-size: 40px;
+    padding: 10px;
+  }
+
+  /* Grid placement */
+  .item1 { grid-column: 1 / -1; }
+
+  .item2 { grid-row: 2 / 6; }
+
+  .item3 { grid-column: 2 / 3; }
+  .item4 { grid-column: 3 / 5; }
+
+  .item5 { grid-column: 2 / 4; }
+  .item6 { grid-column: 4 / 5; }
+
+  .item7 { grid-column: 2 / 3; }
+  .item8 { grid-column: 3 / 4; }
+  .item9 { grid-column: 4 / 5; }
+
+  .item10 { grid-column: 2 / 5; }
+</style>
+</head>
+<body>
+
+<div class="grid-container">
+  <div class="item item1">1</div>
+  <div class="item item2">2</div>
+  <div class="item item3">3</div>
+  <div class="item item4">4</div>
+  <div class="item item5">5</div>
+  <div class="item item6">6</div>
+  <div class="item item7">7</div>
+  <div class="item item8">8</div>
+  <div class="item item9">9</div>
+  <div class="item item10">10</div>
+</div>
+
+</body>
 </html>
